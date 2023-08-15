@@ -1,0 +1,32 @@
+# Welcome to the Mezzmo Artwork Checker wiki!
+
+## A tool designed to help you manage your Mezzmo Actor Artwork
+
+### Overview
+
+[Mezzmo Windows](http://www.conceiva.com/products/mezzmo/default.asp) is a powerful and flexible media server that lets you stream all your media (videos, music and photos) to your devices and web inside your home and outside your home. Install it onto your PC or laptop and start streaming all your files in minutes!  
+
+The Mezzmo Artwork Checker is a tool designed to help you manage the capabilities of Mezzmo.  This tool communicates with your Mezzmo server, maintains a listing of actors / actresses in Mezzmo (along with what movies / TV shows in which they appear), checks to see if Mezzmo has an image for them, tracks the last time the Mezzmo artwork Checker checked the status of the artwork and will fetch an image from TMDB / IMDB if none was found on Mezzmo.  The images are stored in the Mezzmo Artwork Checker IMDB and TMDB folders.  Once reviewed they can be copied to the Mezzmo server UserPoster folder and instantly become available to all Mezzmo clients. The [Mezzmo Kodi Addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki) will sync the image URLs on Mezzmo to all Kodi clients via the background sync process for native mode operation. The Mezzmo Artwork Checker has a complete set of statistics to help manage large library, has detailed reporting / logging and many other features to maximize your viewing pleasure. 
+
+
+***
+
+
+### Features
+
+* Pulls an actor listing from Mezzmo and normalizes it for comparison to poster and UserPoster 
+* Inserts Mezzmo actor records and normalized records into actorArtwork table
+* Pulls UserPoster listing and inserts file into userPosterFile table
+* Updates Mezzmo actorArtwork table if there is a UserPoster file match
+* Pulls Poster listing and inserts file posterFile table
+* Updates Mezzmo actorArtwork table if there is a Poster file match
+* CSV export option
+* Artwork size is fixed 300x450 (WxH) pixels. User selectable sizing is being explored.
+* Last checked tracking and status to keep track of your images 
+* Option to retrieve missing artwork images from both TMDB and IMDB 
+* Command line option to mark images as bad and won't attempt downloading again. 
+* Additional Bad Images folder where bad images can be moved and will be marked as bad. 
+
+
+<br>
+<br>
