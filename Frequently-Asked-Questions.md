@@ -33,4 +33,16 @@ Last updated August 16, 2023
 **Q.**  What is the resolution for the actor / actress images that the Mezzmo Artwork Checker saves and can it be changed ?  <br>
 **A.**  Currently all images are 450x300 and the resolution cannot be changed by the user.  If thee is interest in providing other resolutions please let me know and I'll consider it for a future feature. <br>  
 
+### Running Mezzmo Artwork Checker  
+
+**Q.**  When I run the Mezzmo Artwork Checker with the trailer command, how do I stop it from hanging after downloading the trailers for a movie ? <br>
+**A.**  The most likely cause is that the Mezzmo GUI and/or Mezzmo server service are still running causing potential database contention.  I find it happens rarely but it can happen.   <br>
+
+**Q.**  I didn't backup my Mezzmo Artwork Checker database and have lost it.  What do i do now ? <br>
+**A.**  While this situation isn't preferred, just run the Mezzmo Artwork Checker as normal and the database will be rebuilt from Mezzmo.  You will lose the prior artwork status history but it will be rebuilt as you continue to run the Mezzmo Artwork Checker.  Losing the Mezzmo Artwork Checker database will not impact any of your artwork files or artwork information in Mezzmo / Kodi<br> 
+
+**Q.**  If I run "mezzmo_actor.py images"  without any numeric value, how many images will the Mezzmo artwork Checker attempt to fetch ?
+**Q.**  The Mezzmo Artwork Checker will attempt to fetch the number of images based upon your TMDB Query Count and IMDB Query Count values in the  config.txt file if no images value is specified via the command line.  <br> 
+
+
 <br>
