@@ -20,7 +20,7 @@ The Mezzmo Artwork Checker is a tool designed to help you manage the capabilitie
 * Updates Mezzmo actorArtwork table if there is a UserPoster file match
 * Pulls Poster listing and inserts file posterFile table
 * Updates Mezzmo actorArtwork table if there is a Poster file match
-* CSV export option
+* CSV export [option](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Mezzmo-Artwork-Checker-Data-Export)
 * Artwork size is fixed 300x450 (WxH) pixels. User selectable sizing is being explored.
 * Last checked tracking and status to keep track of your images 
 * Option to retrieve missing artwork images from both TMDB and IMDB 
