@@ -4,7 +4,9 @@ Updated August 15, 2023
 
 [Mezzmo](http://www.conceiva.com/products/mezzmo/default.asp)is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and [outside your](http://www.mezzmo.com/wiki/doku.php?id=streaming_outside_your_home) home. Install Mezzmo onto your PC or laptop and start streaming all your files in minutes! The Mezzmo Artwork Checker is a tool designed to work with Mezzmo and the [Mezzmo Kodi addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki) to enrich your viewing experience and make it much easier to manage Mezzmo actor / actress artwork.  
 
-![actor-checker2](https://github.com/jbinkley60/MezzmoArtworkChecker/assets/63779136/f014243d-9528-4165-9ee3-007df80d5b1f)
+![actor-checker3_995](https://github.com/jbinkley60/MezzmoArtworkChecker/assets/63779136/61e4ac12-00c0-44bb-aa80-7e394263474f)
+
+
 
 Managing artwork for a large Mezzmo library can be challenging.  Couple that with ever changing artwork at the scraper sites and without a tool to assist, it can become an impossible task.  You can run maintenance on Mezzmo to fetch updated images but that can be complicated and runs the risk of modifying your other metadata, if not done properly.  Clients such as Kodi have an even more difficult time due to the lack of a real GUI interface and a limited set of built-in library management tools.  The goal of the Mezzmo Artwork Checker is to provide an easy button approach to manage your actor / actress image artwork.  
 
