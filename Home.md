@@ -23,7 +23,7 @@ The Mezzmo Artwork Checker is a tool designed to help you manage the capabilitie
 * CSV export [option](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Mezzmo-Artwork-Checker-Data-Export)
 * Artwork size is fixed 300x450 (WxH) pixels. User selectable sizing is being explored.
 * Last checked tracking and status to keep track of your images 
-* Option to retrieve missing artwork images from both TMDB and IMDB 
+* Option to retrieve missing artwork images from both TMDB and [IMDB](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Configuration-File#imdb-actor-artwork) 
 * Command line option to mark images as bad and won't attempt downloading again. 
 * Additional Bad Images folder where bad images can be moved and will be marked as bad. 
 
