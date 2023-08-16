@@ -13,8 +13,8 @@ Last updated August 16, 2023
 **Q.**  The Getting Started page says that Python3 and Microsoft windows are required.  Since this runs on Python can I run it on Linux instead ? <br>
 **A.**  Conceptually the Mezzmo Artwork Checker could be run on Linux but it has not been tested and you would need to have SMB mounts from Linux into your Mezzmo database and artwork locations.  While it is technically possible, running on Linux isn't supported. <br>
 
-**Q.**  I want to store my artwork on my NAS.  is that possible ? <br>
-**A.**  Yes, it is possible as long as you have assigned drive letters to your NAS artwork location in Microsoft Windows and your Mezzmo server can access the artwork folders on your NAS. Raw share names like:  \\\MyNAS\Mezzmo\Artwork isn't supported. <br>
+**Q.**  I want to store my artwork on my NAS. Is that possible ? <br>
+**A.**  Yes, it is possible as long as you have assigned drive letters to your NAS artwork location in Microsoft Windows and your Mezzmo server can access the artwork folders on your NAS. using raw share names like:  \\\MyNAS\Mezzmo\Artwork isn't supported. <br>
 
 **Q.**  I am already running Kodi with an artwork tool.  Why do I need the Mezzmo Artwork Checker ? <br>
 **A.**  I believe the Mezzmo Artwork Checker is far superior to other solutions with its level of integration with Mezzmo and Kodi, [the features](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki#features) it provides (including automatically downloading artwork, syncing from actor and artwork changes with Mezzmo, centralized artwork hosting vs. managing individual artwork files on each Kodi client and overall automation \ ease of support.  <br> 
