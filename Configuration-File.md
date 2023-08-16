@@ -11,10 +11,10 @@ The Mezzmo Artwork Checker comes with a [sample configuration file](https://gith
 |-----------------------|-----------------------------------------------------------------------------------------------------|
 | v:\Mezzmo\            | The is the path to your Mezzmo database file from the PC running the Mezzmo Artwork Checker         |
 | v:\mezzmo\artwork\    | This is the local path from the PC running the Mezzmo Artwork Checker to your Mezzmo artwork folder |
-| Your-IMDB-API-Key     | IMDB API Key.  **Not required.  See below**                                                             |
+| Your-IMDB-API-Key     | IMDB API Key.  **Not required.  See below**                                                         |
 | 30                    | IMDB Query Count - Suggest keeping IMDB and TMDB counts the same (1-500 recommended, 1000 Max)      |
 | a6898792995042896256585082db0842 | TMDB API key for Mezzmo Artwork Checker.  Do not change.                                 |
-|30			| TMDB Query Count - Suggest keeping IMDB and TMDB counts the same (1-500 recommended, 1000 Max)      |
+| 30			| TMDB Query Count - Suggest keeping IMDB and TMDB counts the same (1-500 recommended, 1000 Max)      |
 | 5                     | IMDB retry limit - Maximum value is 10 - Default value is 5                                         |
 
 
