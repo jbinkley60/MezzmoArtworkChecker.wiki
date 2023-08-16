@@ -1,0 +1,36 @@
+Last updated August 16, 2023
+
+<br>
+
+The Mezzmo Artwork Checker comes with a [sample configuration file](https://github.com/jbinkley60/MezzmoArtworkChecker/blob/main/config.txt).  Before using the Mezzmo Artwork Checker, you will need to review the file and modify for your environment.   
+
+<br>
+
+
+| Setting Option        |                         Definition and proper usage                                                 |
+|-----------------------|-----------------------------------------------------------------------------------------------------|
+| v:\Mezzmo\            | The is the path to your Mezzmo database file from the PC running the Mezzmo Artwork Checker         |
+| v:\mezzmo\artwork\    | This is the local path from the PC running the Mezzmo Artwork Checker to your Mezzmo artwork folder |
+| Your-IMDB-API-Key     | IMDB API Key.  **Not required.  See below**                                                             |
+| 30                    | IMDB Query Count - Suggest keeping IMDB and TMDB counts the same (1-500 recommended, 1000 Max)      |
+| a6898792995042896256585082db0842 | TMDB API key for Mezzmo Artwork Checker.  Do not change.                                 |
+|30			| TMDB Query Count - Suggest keeping IMDB and TMDB counts the same (1-500 recommended, 1000 Max)      |
+| 5                     | IMDB retry limit - Maximum value is 10 - Default value is 5                                         |
+
+
+
+**Notes**
+
+* This tool does not modify the your Mezzmo database but it does read from it, please backup your Mezzmo database before using the Mezzmo Artwork Checker
+* It is also highly suggested to run this tool with the Mezzmo server service stopped and the Mezzmo GUI shutdown to avoid any potential database contention.
+
+
+
+**IMDB Actor artwork**
+
+An IMDB key is required to fetch IMDB actor artwork.  **It is not required for the Mezzmo Artwork Checker to operate.** Adding an IMDB API key allows the tool to check TMDB and then IMDB for actor images.  If no IMDB key is found the Mezzmo artwork checker will only check TMDB.  Keys are available [here](https://imdb-api.com/pricing) .  A free key will allow downloading up to 100 IMDB actor images per day.  Higher capacity keys are available at a nominal cost.  An IMDB key can be shared between the Mezzmo Artwork Checker and the Mezzmo Trailer Checker.
+
+
+<br>
+<br>
+<br>
