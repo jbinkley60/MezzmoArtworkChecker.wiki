@@ -16,7 +16,7 @@ Getting started with the Mezzmo Artwork Checker a fairly simple 5 step process:
 2. Download the latest version of the Mezzmo Artwork checker from the [GitHub page](https://github.com/jbinkley60/MezzmoArtworkChecker).  Click on the Green Code button and then Download ZIP.  
 3. Unzip the downloaded release zip file into the folder in which you want to run on your system.  It is highly suggested to unzip this file into an empty folder which will only contain the Mezzmo Trailer checker.
 4. Update the config.txt file to fit your environment.  The instructions can be [found here](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Configuration-File)
-5. Run the Mezzmo Artwork Checker tool.  Instructions can be found here. 
+5. Run the Mezzmo Artwork Checker tool.  Instructions can be [found here](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Running-Mezzmo-Artwork-Checker). 
 
 <br>
 
