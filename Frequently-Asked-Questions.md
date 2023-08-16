@@ -42,8 +42,8 @@ Last updated August 16, 2023
 **Q.**  I didn't backup my Mezzmo Artwork Checker database and have lost it.  What do i do now ? <br>
 **A.**  While this situation isn't preferred, just run the Mezzmo Artwork Checker as normal and the database will be rebuilt from Mezzmo.  You will lose the prior artwork status history but it will be rebuilt as you continue to run the Mezzmo Artwork Checker.  Losing the Mezzmo Artwork Checker database will not impact any of your artwork files or artwork information in Mezzmo / Kodi<br> 
 
-**Q.**  If I run "mezzmo_actor.py images"  without any numeric value, how many images will the Mezzmo artwork Checker attempt to fetch ?
-**Q.**  The Mezzmo Artwork Checker will attempt to fetch the number of images based upon your TMDB Query Count and IMDB Query Count values in the  config.txt file if no images value is specified via the command line.  <br> 
+**Q.**  If I run "mezzmo_actor.py images"  without any numeric value, how many images will the Mezzmo artwork Checker attempt to fetch ? <br>
+**A.**  The Mezzmo Artwork Checker will attempt to fetch the number of images based upon your TMDB Query Count and IMDB Query Count values in the  config.txt file if no images value is specified via the command line.  <br> 
 
 
 <br>
