@@ -30,7 +30,7 @@ Last updated August 16, 2023
 **Q.**  Will the Mezzmo Artwork Checker be impacted by Kodi upgrades ? Or will it impact my Kodi upgrades ? <br>
 **A.**  No, to both.  Since the Mezzmo Artwork checker only reads from Mezzmo and does not interface directly with Kodi.  The Mezzmo Kodi addon runs on Kodi and it has a seamless upgrade process across all Kodi versions.  [See here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-kodi-upgrades) for more details. <br>  
 
-**Q.**  What is the resolution for the actor / actress images that the Mezzmo artwork Checker saves and can it be changed ?  <br>
+**Q.**  What is the resolution for the actor / actress images that the Mezzmo Artwork Checker saves and can it be changed ?  <br>
 **A.**  Currently all images are 450x300 and the resolution cannot be changed by the user.  If thee is interest in providing other resolutions please let me know and I'll consider it for a future feature. <br>  
 
 <br>
