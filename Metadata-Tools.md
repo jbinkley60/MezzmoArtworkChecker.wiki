@@ -5,7 +5,7 @@ Beginning with version 0.0.17 of the Mezzmo Artwork Checker additional tools to 
 
 The first feature, manual creation of NFO files will be delivered with version 0.0.17.  It will be command line invoked with:
 
-**mezzmo.artwork.py nfo** 
+**mezzmo_actor.py nfo** 
 
 <br>
 
@@ -17,7 +17,7 @@ This will provide a prompt to enter the movie name (and optional release year) f
 
 The NFO utility will then query TMDB for movies which match your criteria and provide you a list of which movie you would like to select.
 
-![nfo2](https://github.com/jbinkley60/MezzmoArtworkChecker/assets/63779136/a76c7a65-e581-4373-a3ab-5e5e6a92cafd)
+![nfo2](https://github.com/jbinkley60/MezzmoArtworkChecker/assets/63779136/5fa010e9-278e-4d45-bd79-f1e7c9ccea18)
 
 <br>
 
