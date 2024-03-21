@@ -1,9 +1,9 @@
 Updated March 20, 2024
 
 
-Beginning with version 0.0.17 of the Mezzmo Artwork Checker additional tools to create NFO files for importing into Mezzmo, scraping files to create NFO files and eventually supporting dire4ct reading and writing of movie metadata to Mezzmo will be added.  
+Beginning with version 1.0.17 of the Mezzmo Artwork Checker additional tools to create NFO files for importing into Mezzmo, scraping files to create NFO files and eventually supporting dire4ct reading and writing of movie metadata to Mezzmo will be added.  
 
-The first feature, manual creation of NFO files will be delivered with version 0.0.17.  It will be command line invoked with:
+The first feature, manual creation of NFO files will be delivered with version 1.0.17.  It will be command line invoked with:
 
 **mezzmo_actor.py nfo** 
 
