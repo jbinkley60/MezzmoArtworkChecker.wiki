@@ -1,5 +1,6 @@
 Updated March 20, 2024
 
+**This page will be updated regularly.  Check back often for the latest information.**
 
 Beginning with version 1.0.17 of the Mezzmo Artwork Checker additional tools to create NFO files for importing into Mezzmo, scraping files to create NFO files and eventually supporting dire4ct reading and writing of movie metadata to Mezzmo will be added.  
 
