@@ -68,11 +68,12 @@ Mezzmo currently cannot import all NFO metadata due to a lack of standards for s
 
 ![nfo8](https://github.com/jbinkley60/MezzmoArtworkChecker/assets/63779136/dc4c3e67-0397-44b7-b317-32448706365d)
 
+When you are done you can leave the NFO and image files in the folder or copy them out elsewhere for safe keeping.  Mezzmo will not need them again unless you decide to do maintenance with an override or clear your Mezzmo database.  I typically do neither and move the NFO and image files.
 
 
 
-
-
+<BR>
+<BR>
 
 
 
