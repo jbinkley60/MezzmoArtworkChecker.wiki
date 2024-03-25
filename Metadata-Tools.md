@@ -38,6 +38,41 @@ Once you select the movie it will generate the NFO file, the poster, the fanart 
 The extras file contains metadata which currently isn't supported by the NFO process / standards so these can be cut/pasted into the properties screen in Mezzmo, once the movie and NFO files are discovered by Mezzmo.  
 
 <br>
+
+### Mezzmo NFO Importing
+
+Mezzmo has built-in [NFO file importing capabilities](http://www.mezzmo.com/wiki/doku.php?id=metadata_retrieval_settings).   NFO files can be created from the NFO Creator above, [TMM](https://www.tinymediamanager.org/), Kodi and other sources.  
+
+In this example you will see how to import NFO data into Mezzmo using the NFO Creator above but the general process is the same, regardless of the NFO creation source.  
+
+The first thing you will want to do is copy your NFO file, movie video file and artwork files into the Mezzmo folder you wish to have the movie and metadata discovered.  In this case the movie I am using is copied into a folder called Action where I keep action movies. Note that the video file, movie and artwork files must [have matching names](http://www.mezzmo.com/wiki/doku.php?id=metadata_retrieval_settings#get_text_metadata_and_artwork_from_xbmc_nfo_tbn_files). 
+
+![nfo5](https://github.com/jbinkley60/MezzmoArtworkChecker/assets/63779136/dd7c63e4-dd56-4382-b9b7-237a7e6f47da)
+
 <br>
+
+Next go to the Mezzmo GUI and browse the folder where you copied the movie, artwork and NFO files.  Mezzmo will then import the metadata.  
+
+![nfo6](https://github.com/jbinkley60/MezzmoArtworkChecker/assets/63779136/78488edf-3156-4004-958b-556ff954bc74)
+
+<br>
+
+You can go to the video properties (You may need to refresh first) and see the imported metadata.
+
+![nfo7](https://github.com/jbinkley60/MezzmoArtworkChecker/assets/63779136/553070f0-626e-44ae-8ea2-f97149be21c6)
+
+<br>
+
+Mezzmo currently cannot import all NFO metadata due to a lack of standards for some fields.  The NFO creator above creates an extras file which has some additional metadata which you can cut / paste into the Mezzmo properties.
+
+
+![nfo8](https://github.com/jbinkley60/MezzmoArtworkChecker/assets/63779136/dc4c3e67-0397-44b7-b317-32448706365d)
+
+
+
+
+
+
+
 
 
