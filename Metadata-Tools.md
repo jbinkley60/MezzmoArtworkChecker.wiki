@@ -1,4 +1,4 @@
-Updated March 25, 2024
+Updated March 26, 2024
 
 **This page will be updated regularly.  Check back often for the latest information.**
 
@@ -30,12 +30,27 @@ Once you select a movie you will be prompted to enter a custom NFO file name.  Y
 
 ![nfo3](https://github.com/jbinkley60/MezzmoArtworkChecker/assets/63779136/0873de7d-38ec-44b9-9d6e-6f55cf8b0037)
 
+<br>
 
 Once you select the movie it will generate the NFO file, the poster, the fanart and the extras files and place them in the NFO folder.
 
-![nfo4](https://github.com/jbinkley60/MezzmoArtworkChecker/assets/63779136/16788503-c5ec-4fd7-9297-58716c51e565)
-
 The extras file contains metadata which currently isn't supported by the NFO process / standards so these can be cut/pasted into the properties screen in Mezzmo, once the movie and NFO files are discovered by Mezzmo.  
+
+After creating the movie NFO, Extras and image files you will be prompted as to whether you'd like the Mezzmo Artwork Checker to automatically search for new actor / actress images.  
+ 
+![nfo9](https://github.com/jbinkley60/MezzmoArtworkChecker/assets/63779136/024a7e09-c129-4c7a-958e-9e505be4a358)
+
+<br>
+
+If you answer Y the Mezzmo Artwork Checker will query to see if the actor / actress doesn't exist already in Mezzmo or if they do exist but don't have an image in either the Mezzmo Poster or UserPoster folders.
+
+![nfo10](https://github.com/jbinkley60/MezzmoArtworkChecker/assets/63779136/a1f4bbeb-5857-4c36-b5fc-83899544ea5b)
+
+<br>
+
+If it finds new images on TMDB it will download them and place them in the local Mezzmo Artwork Checker UserPoster folder so that you can review them prior to copying them to the Mezzmo UserPoster folder.
+
+![nfo11](https://github.com/jbinkley60/MezzmoArtworkChecker/assets/63779136/1c37f4c3-01e2-47a4-afac-a8944ceb81e8)
 
 <br>
 
