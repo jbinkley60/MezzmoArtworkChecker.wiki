@@ -76,6 +76,7 @@ Here's a sample display of running the Mezzmo Artwork Checker running normally:
 
 When the Mezzmo Artwork Checker completes it will provide a set of statistics:
 
+![screen_output4](https://github.com/user-attachments/assets/9df69fd6-2936-4fb0-8a2b-6284e8945b64)
 
 
 Beginning with version 1.0.18 support for the Mezzmo Kodi Addon feature [Kodi Additional Artwork](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Artwork#kodi-additional-artwork) has been added and the number of additional artwork images found in the UserPoster folder will be displayed in the statistics.
