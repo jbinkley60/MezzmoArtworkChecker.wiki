@@ -1,4 +1,4 @@
-Last updated August 16, 2023
+Last updated August 27, 2024
 
 There Mezzmo Artwork Checker is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.
 
@@ -59,6 +59,8 @@ Mezzmo has a feature called UserPoster. Essentially it provides the ability to o
 
 When you run the Mezzmo Artwork Checker images it fetches will be placed in subfolders called TMDB and IMDB.  Once you've reviewed the images and are satisfied with them simply copy them to the Mezzmo UserPoster folder.  From there Mezzmo will see them when actor images are requested and serve them up accordingly to the clients.  The [Mezzmo Kodi addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki) will handle background sync when running in native Kodi mode.  If the Mezzmo Artwork Checker downloads  a bad image or one you don't like you can manually find a new image and replace it (keep the file name the same) or move it to the bad folder and run the bad command so that the checker will not download it again in the future.
 
+You can find more details on the Mezzmo Kodi Addon Wiki under [Managing Your Artwork](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Artwork).
+
 <br>
 
 ***
@@ -74,7 +76,10 @@ Here's a sample display of running the Mezzmo Artwork Checker running normally:
 
 When the Mezzmo Artwork Checker completes it will provide a set of statistics:
 
-![screen_output2_updated](https://github.com/jbinkley60/MezzmoArtworkChecker/assets/63779136/34e5eff2-8714-4ef4-9260-ef2bcb8f575b)
+
+
+Beginning with version 1.0.18 support for the Mezzmo Kodi Addon feature [Kodi Additional Artwork](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Artwork#kodi-additional-artwork) has been added and the number of additional artwork images found in the UserPoster folder will be displayed in the statistics.
+
 
 
 <br>
