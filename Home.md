@@ -14,6 +14,8 @@ The Mezzmo Artwork Checker is a tool designed to help you manage the capabilitie
 
 ### Features
 
+
+* Now available in both native Python and Windows x64 EXE formats  - **New**
 * Pulls an actor listing from Mezzmo and normalizes it for comparison to poster and UserPoster 
 * Inserts Mezzmo actor records and normalized records into actorArtwork table
 * Pulls UserPoster listing and inserts file into userPosterFile table
