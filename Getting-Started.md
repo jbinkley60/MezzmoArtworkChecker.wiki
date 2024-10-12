@@ -1,4 +1,4 @@
-Last updated August 16, 2023
+Last updated October 12, 2024
 
 There is a lot of information in this Wiki and it may feel a bit daunting to get started.  The goal of this tool, the [Mezzmo Kodi addon](https://github.com/Conceiva/MezzmoKodiPlugin) and [Mezzmo](http://www.conceiva.com/products/mezzmo/default.asp) itself is to make things as easy as possible to give you your time back to enjoy viewing your media vs. spending all your time managing the tools and infrastructure.  
 
@@ -10,13 +10,15 @@ There is a lot of information in this Wiki and it may feel a bit daunting to get
 
 <br>
 
-Getting started with the Mezzmo Artwork Checker a fairly simple 5 step process:
+Getting started with the Mezzmo Artwork Checker a fairly simple 6 step process:
 
-1. Ensure Python 3.x is loaded on the Windows computer which will be running this tool.  Python3.x can be [found here](https://www.python.org/downloads/).
-2. Download the latest version of the Mezzmo Artwork checker from the [GitHub page](https://github.com/jbinkley60/MezzmoArtworkChecker).  Click on the Green Code button and then Download ZIP.  
-3. Unzip the downloaded release zip file into the folder in which you want to run on your system.  It is highly suggested to unzip this file into an empty folder which will only contain the Mezzmo Trailer checker.
-4. Update the config.txt file to fit your environment.  The instructions can be [found here](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Configuration-File)
-5. Run the Mezzmo Artwork Checker tool.  Instructions can be [found here](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Running-Mezzmo-Artwork-Checker). 
+
+1. Determine which format of the Mezzmo Arwork Checker you wish to run, native Python or Windows x64 .exe .  If you wish to run the native Python version then proceed to step 2 otherwise go to step 3 for the Windows x64 exe version.
+2. Ensure Python 3.x is loaded on the Windows computer which will be running this tool.  Python3.x can be [found here](https://www.python.org/downloads/).
+3. Download the latest version of the Mezzmo Artwork Checker from the [Releases](https://github.com/jbinkley60/MezzmoArtworkChecker/releases) section of the GitHub page.  Look for the Latest Version tag (in this case 1.0.19) and determine which zip file you wish to download.  You can click on the link in the table provided for your desired format.  
+4. Unzip the downloaded release zip file into the folder in which you want to run on your system.  It is highly suggested to unzip this file into an empty folder which will only contain the Mezzmo Artwork Checker.
+5. Update the config.txt file to fit your environment.  The instructions can be [found here](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Configuration-File)
+6. Run the Mezzmo Artwork Checker tool.  Instructions can be [found here](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Running-Mezzmo-Artwork-Checker). 
 
 <br>
 
