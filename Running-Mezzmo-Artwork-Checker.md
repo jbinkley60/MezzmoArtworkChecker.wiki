@@ -1,6 +1,6 @@
-Last updated October 12, 2024
+Last updated October 30, 2024
 
-There Mezzmo Artwork Checker is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.
+The Mezzmo Artwork Checker is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.
 
 **Note that the native Python and Windows x64 exe formats of the Mezzmo Artwork Checker have the exact same command structures. You can use mezzmo_actor.py and mezzmo_actor.exe interchangeably depending upon which version you are running.**
 
