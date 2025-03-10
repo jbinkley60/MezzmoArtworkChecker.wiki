@@ -11,6 +11,12 @@ The Mezzmo Artwork Checker is a tool designed to help you manage the capabilitie
 
 ***
 
+### Major New Features and Fixes
+
+**March 10, 2025, 2025** - Version 1.0.20 adds a major new feature which now allows selecting 3 sizes of actor artwork: 300x450, 500x750 or 780x1170 .  It also improves the logging and adds automatic trimming of the logfile at 10,000 lines. 
+
+
+***
 
 ### Features
 
