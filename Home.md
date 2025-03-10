@@ -15,7 +15,7 @@ The Mezzmo Artwork Checker is a tool designed to help you manage the capabilitie
 ### Features
 
 
-* Now available in both native Python and Windows x64 EXE formats  - **New**
+* Now available in both native Python and Windows x64 EXE formats
 * Pulls an actor listing from Mezzmo and normalizes it for comparison to poster and UserPoster 
 * Inserts Mezzmo actor records and normalized records into actorArtwork table
 * Pulls UserPoster listing and inserts file into userPosterFile table
@@ -23,7 +23,7 @@ The Mezzmo Artwork Checker is a tool designed to help you manage the capabilitie
 * Pulls Poster listing and inserts file posterFile table
 * Updates Mezzmo actorArtwork table if there is a Poster file match
 * CSV export [option](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Mezzmo-Artwork-Checker-Data-Export)
-* Artwork size is fixed 300x450 (WxH) pixels. User selectable sizing is being explored.
+* User selectable actor artwork size 300x450, 500x750 or 780x1170 (WxH) pixels. **(New)**
 * Last checked tracking and status to keep track of your images 
 * Option to retrieve missing artwork images from both TMDB and [IMDB](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Configuration-File#imdb-actor-artwork) 
 * Command line option to mark images as bad and won't attempt downloading again. 
