@@ -1,4 +1,4 @@
-Last updated August 27, 2024
+Last updated March 10, 2025
 
 <br>
 
@@ -16,6 +16,7 @@ The Mezzmo Artwork Checker comes with a [sample configuration file](https://gith
 | a6898792995042896256585082db0842 | TMDB API key for Mezzmo Artwork Checker.  Do not change.                                 |
 | 30			| TMDB Query Count - Suggest keeping IMDB and TMDB counts the same (1-500 recommended, 1000 Max)      |
 | 5                     | IMDB retry limit - Maximum value is 10 - Default value is 5                                         |
+| w300                  | Actor image size w300, w500, w780. w = image width.  Default is w300                                |
 
 
 
@@ -23,6 +24,7 @@ The Mezzmo Artwork Checker comes with a [sample configuration file](https://gith
 
 * This tool does not modify the your Mezzmo database but it does read from it, please backup your Mezzmo database before using the Mezzmo Artwork Checker
 * It is also highly suggested to run this tool with the Mezzmo server service stopped and the Mezzmo GUI shutdown to avoid any potential database contention.
+* The actor image sizes correspond to: w300 = 300x450, w500 = 500x750 or w780 = 780x1170 
 
 <br>
 
