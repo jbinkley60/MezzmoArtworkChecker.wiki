@@ -41,7 +41,7 @@ The Mezzmo Artwork Checker is a tool designed to help you manage the capabilitie
 * Option to retrieve missing artwork images from both TMDB and [IMDB](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Configuration-File#imdb-actor-artwork) 
 * Command line option to mark images as bad and won't attempt downloading again. 
 * Additional Bad Images folder where bad images can be moved and will be marked as bad. 
-* Create NFO, artwork and extras information files for movies to import into Mezzmo.  
+* Create NFO, artwork and extras information files [for movies](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Metadata-Tools#nfo-creator) to import into Mezzmo.  
 * Create NFO, series.xml, extras information and artwork [for TV Shows](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Metadata-Tools#nfo-tv-show-creator)  **(New)**
 
 <br>
