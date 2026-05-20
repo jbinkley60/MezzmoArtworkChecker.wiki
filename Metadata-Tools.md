@@ -6,9 +6,10 @@ Updated May 20, 2026
 
 Beginning with version 1.0.17 of the Mezzmo Artwork Checker additional tools to create NFO files for importing into Mezzmo, scraping files to create NFO files and eventually supporting direct reading and writing of movie metadata to Mezzmo was added.  
 
-The first feature, manual creation of NFO files will be delivered with version 1.0.17.  It will be command line invoked with:
+The first feature, manual creation of NFO files will be delivered with version 1.0.17.  It will be command line invoked with either:
 
-**mezzmo_actor.py nfo** 
+**mezzmo_actor.py nfo**  <br>
+**mezzmo_actor.exe nfo** 
 
 <br>
 
@@ -62,26 +63,21 @@ A new menu option 2 was added to allow entering the TV Show series name and opti
 
 <img width="919" height="480" alt="nfo_tv1" src="https://github.com/user-attachments/assets/c34dab8f-1cd9-472d-9045-8c70a89a7474" />
 
-<br>
 
-The NFO utility will then query TMDB for TV Shows which match your criteria and provide you a list of which TV Show you would like to select.
+
+<br> The NFO utility will then query TMDB for TV Shows which match your criteria and provide you a list of which TV Show you would like to select.
 
 <img width="922" height="480" alt="nfo_tv3" src="https://github.com/user-attachments/assets/58ac32e2-38dd-4282-80cb-1bbf7bd9a5c0" />
 
-<br>
-
-Once you select the TV Show it will generate the Series XML file, the poster, the fanart, the folder and the extras files and place them in the NFO folder.
+<br> Once you select the TV Show it will generate the Series XML file, the poster, the fanart, the folder and the extras files and place them in the NFO folder.
 
 The extras file contains metadata which currently isn't supported by the NFO process / standards so these can be cut/pasted into the properties screen in Mezzmo, once the movie and NFO files are discovered by Mezzmo.  
 
 <img width="921" height="480" alt="nfo_tv4" src="https://github.com/user-attachments/assets/a04ac544-3fe5-4fad-b3a6-3f876204230a" />
 
-<br>
-
-Here is what the NFO folder will look like after creating the files.
+<br> Here is what the NFO folder will look like after creating the files.
 
 <img width="927" height="480" alt="nfo_tv5" src="https://github.com/user-attachments/assets/0080087d-4616-4f28-9b50-dfb1f03ab2f0" />
-
 
 <br>
 
@@ -117,9 +113,8 @@ Mezzmo currently cannot import all NFO metadata due to a lack of standards for s
 When you are done you can leave the NFO and image files in the folder or copy them out elsewhere for safe keeping.  Mezzmo will not need them again unless you decide to do maintenance with an override or clear your Mezzmo database.  I typically do neither and move the NFO and image files.
 
 
-
-<BR>
-<BR>
+<br>
+<br>
 
 
 
