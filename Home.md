@@ -13,7 +13,11 @@ The Mezzmo Artwork Checker is a tool designed to help you manage the capabilitie
 
 ### Major New Features and Fixes
 
-**March 19, 2025** - Version 1.0.21 Fixes an obscure bug where an actor with a Unicode character in their name that had an image in the IMDB folder that hadn't yet been moved to the userposter folder would cause TMDB fetching failures caused by logfile writing of the Unicode character.
+**May 20, 2026** - version 1.0.23 - Updated the Python libraries for all TMDB API calls to improve compatibility and added [NFO creation for TV Shows](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Metadata-Tools#nfo-tv-show-creator) and artwork.  
+
+**March 29, 2025** - Version 1.0.22 fixed IMDB skip reporting and added additional diagnostic logging for troubleshooting. 
+
+**March 19, 2025** - Version 1.0.21 fixes an obscure bug where an actor with a Unicode character in their name that had an image in the IMDB folder that hadn't yet been moved to the userposter folder would cause TMDB fetching failures caused by logfile writing of the Unicode character.
 
 **March 10, 2025** - Version 1.0.20 adds a major new feature which now allows selecting 3 sizes of actor artwork [via the configuration file](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Configuration-File): 300x450, 500x750 or 780x1170 .  It also improves the logging and adds automatic trimming of the logfile at 10,000 lines. 
 
@@ -32,12 +36,13 @@ The Mezzmo Artwork Checker is a tool designed to help you manage the capabilitie
 * Pulls Poster listing and inserts file posterFile table
 * Updates Mezzmo actorArtwork table if there is a Poster file match
 * CSV export [option](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Mezzmo-Artwork-Checker-Data-Export)
-* User selectable actor artwork size 300x450, 500x750 or 780x1170 (WxH) pixels. **(New)**
+* User selectable actor artwork size 300x450, 500x750 or 780x1170 (WxH) pixels.
 * Last checked tracking and status to keep track of your images 
 * Option to retrieve missing artwork images from both TMDB and [IMDB](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Configuration-File#imdb-actor-artwork) 
 * Command line option to mark images as bad and won't attempt downloading again. 
 * Additional Bad Images folder where bad images can be moved and will be marked as bad. 
-
+* Create NFO, artwork and extras information files for movies to import into Mezzmo.  
+* Create NFO, series.xml, extras information and artwork [for TV Shows](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Metadata-Tools#nfo-tv-show-creator)  **(New)**
 
 <br>
 <br>
