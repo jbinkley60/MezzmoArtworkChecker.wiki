@@ -56,13 +56,34 @@ If it finds new images on TMDB it will download them and place them in the local
 
 ### NFO TV Show Creator
 
-Beginning with version 1.0.23 of the Mezzmo Artwork Checker the NFO creation utility was expanded to support Tv Shows.  This new feature will create a series.xml and extras.nfo file along with artwork for the Mezzmo TV Show folder in your library. 
+Beginning with version 1.0.23 of the Mezzmo Artwork Checker the NFO creation utility was expanded to support TV Shows.  This new feature will create a series.xml and extras.nfo file along with artwork for the Mezzmo TV Show folder in your library. 
 
 A new menu option 2 was added to allow entering the TV Show series name and optional first year aired  for which you you wish to gather NFO metadata.
 
 <img width="919" height="480" alt="nfo_tv1" src="https://github.com/user-attachments/assets/c34dab8f-1cd9-472d-9045-8c70a89a7474" />
 
+<br>
 
+The NFO utility will then query TMDB for TV Shows which match your criteria and provide you a list of which TV Show you would like to select.
+
+<img width="922" height="480" alt="nfo_tv3" src="https://github.com/user-attachments/assets/58ac32e2-38dd-4282-80cb-1bbf7bd9a5c0" />
+
+<br>
+
+Once you select the TV Show it will generate the Series XML file, the poster, the fanart, the folder and the extras files and place them in the NFO folder.
+
+The extras file contains metadata which currently isn't supported by the NFO process / standards so these can be cut/pasted into the properties screen in Mezzmo, once the movie and NFO files are discovered by Mezzmo.  
+
+<img width="921" height="480" alt="nfo_tv4" src="https://github.com/user-attachments/assets/a04ac544-3fe5-4fad-b3a6-3f876204230a" />
+
+<br>
+
+Here is what the NFO folder will look like after creating the files.
+
+<img width="927" height="480" alt="nfo_tv5" src="https://github.com/user-attachments/assets/0080087d-4616-4f28-9b50-dfb1f03ab2f0" />
+
+
+<br>
 
 ### Mezzmo NFO Importing
 
