@@ -1,10 +1,10 @@
-Updated March 26, 2024
+Updated May 20, 2026
 
 **This page will be updated regularly.  Check back often for the latest information.**
 
 ### NFO Creator
 
-Beginning with version 1.0.17 of the Mezzmo Artwork Checker additional tools to create NFO files for importing into Mezzmo, scraping files to create NFO files and eventually supporting dire4ct reading and writing of movie metadata to Mezzmo will be added.  
+Beginning with version 1.0.17 of the Mezzmo Artwork Checker additional tools to create NFO files for importing into Mezzmo, scraping files to create NFO files and eventually supporting direct reading and writing of movie metadata to Mezzmo was added.  
 
 The first feature, manual creation of NFO files will be delivered with version 1.0.17.  It will be command line invoked with:
 
@@ -53,6 +53,16 @@ If it finds new images on TMDB it will download them and place them in the local
 ![nfo11](https://github.com/jbinkley60/MezzmoArtworkChecker/assets/63779136/1c37f4c3-01e2-47a4-afac-a8944ceb81e8)
 
 <br>
+
+### NFO TV Show Creator
+
+Beginning with version 1.0.23 of the Mezzmo Artwork Checker the NFO creation utility was expanded to support Tv Shows.  This new feature will create a series.xml and extras.nfo file along with artwork for the Mezzmo TV Show folder in your library. 
+
+A new menu option 2 was added to allow entering the TV Show series name and optional first year aired  for which you you wish to gather NFO metadata.
+
+<img width="919" height="480" alt="nfo_tv1" src="https://github.com/user-attachments/assets/c34dab8f-1cd9-472d-9045-8c70a89a7474" />
+
+
 
 ### Mezzmo NFO Importing
 
