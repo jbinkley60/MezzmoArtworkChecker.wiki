@@ -1,4 +1,4 @@
-Last updated March 10, 2025
+Last updated August 16, 2026
 
 <br>
 
@@ -13,18 +13,20 @@ The Mezzmo Artwork Checker comes with a [sample configuration file](https://gith
 | v:\mezzmo\artwork\    | This is the local path from the PC running the Mezzmo Artwork Checker to your Mezzmo artwork folder |
 | Your-IMDB-API-Key     | IMDB API Key.  **Not required.  See below**                                                         |
 | 30                    | IMDB Query Count - Suggest keeping IMDB and TMDB counts the same (1-500 recommended, 1000 Max)      |
-| a6898792995042896256585082db0842 | TMDB API key for Mezzmo Artwork Checker.  Do not change.                                 |
+| a6898792995042896256585082db0842 | TMDB API key for Mezzmo Artwork Checker. Only modify this line if you want to use your own TMDB key                                  |
 | 30			| TMDB Query Count - Suggest keeping IMDB and TMDB counts the same (1-500 recommended, 1000 Max)      |
 | 5                     | IMDB retry limit - Maximum value is 10 - Default value is 5                                         |
 | w300                  | Actor image size w300, w500, w780. w = image width.  Default is w300                                |
+| 1                     | Mezzmo DB Connection Mode 1 = Normal journal mode 2 = WAL mode 1 is default                         |
 
 
 
 **Notes**
 
-* This tool does not modify the your Mezzmo database but it does read from it, please backup your Mezzmo database before using the Mezzmo Artwork Checker
-* It is also highly suggested to run this tool with the Mezzmo server service stopped and the Mezzmo GUI shutdown to avoid any potential database contention.
-* The actor image sizes correspond to: w300 = 300x450, w500 = 500x750 or w780 = 780x1170 
+* Please backup your Mezzmo database before using the Mezzmo Artwork Checker.  The meta option will prompt you when using the Mezzmo direct database updates.
+* It is also highly suggested to run this tool with the Mezzmo server service stopped and the Mezzmo GUI shutdown to avoid any potential database contention.  When using the meta option you will be asked prior to direct Mezzmo database updates
+* The actor image sizes correspond to: w300 = 300x450, w500 = 500x750 or w780 = 780x1170
+* WAL mode isn't recommended unless you are running the Mezzmo Artwork Checker directly on your Mezzmo server machine
 
 <br>
 
