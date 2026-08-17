@@ -18,6 +18,7 @@ The Mezzmo Artwork Checker comes with a [sample configuration file](https://gith
 | 5                     | IMDB retry limit - Maximum value is 10 - Default value is 5                                         |
 | w300                  | Actor image size w300, w500, w780. w = image width.  Default is w300                                |
 | 1                     | Mezzmo DB Connection Mode 1 = Normal journal mode 2 = WAL mode 1 is default                         |
+| Yes                   | Full filtered query when searching for TV show episodes. No is faster nut may include albums and moviesets, in addition to TV shows.  Yes is default and slower but will only include TV Shows in the search results. | 
 
 
 
@@ -26,7 +27,7 @@ The Mezzmo Artwork Checker comes with a [sample configuration file](https://gith
 * Please backup your Mezzmo database before using the Mezzmo Artwork Checker.  The meta option will prompt you when using the Mezzmo direct database updates.
 * It is also highly suggested to run this tool with the Mezzmo server service stopped and the Mezzmo GUI shutdown to avoid any potential database contention.  When using the meta option you will be asked prior to direct Mezzmo database updates
 * The actor image sizes correspond to: w300 = 300x450, w500 = 500x750 or w780 = 780x1170
-* WAL mode isn't recommended unless you are running the Mezzmo Artwork Checker directly on your Mezzmo server machine
+* WAL mode isn't recommended unless you are running the Mezzmo Artwork Checker directly on your Mezzmo server machine and even then use with caution.
 
 <br>
 
