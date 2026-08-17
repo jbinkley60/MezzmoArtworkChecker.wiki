@@ -41,6 +41,7 @@ With the TVDB version 3 API shutting down at the end of July 2026, Mezzmo users 
 - Additional language support for TV Show episode and serial.xml creation (es, fr and de initially)
 - Search TMDB for matching series information when episode search from existing Mezzmo database does not match (i.e. TVDB and TMDB series names do not match)
 - Switch to support overwriting existing Mezzmo episode series names with new TMDB series names when they do not match
+- Display country of origin and/or language for movies and TV Shows when searching TMDB and providing a user selection list in Mezzmo Artwork Checker
 - Rewrite movie NFO code to match newer TV Show episode NFO creation code
 - Add option to perform direct Mezzmo database updates for movie metadata to match episodes 
 
