@@ -13,6 +13,8 @@ The Mezzmo Artwork Checker is a tool designed to help you manage the capabilitie
 
 ### Major New Features and Fixes
 
+See the new [Proposed Fteatures page](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Proposed-New-Features) page to see features currently under development, being consider and proposed requests.
+
 **May 20, 2026** - version 1.0.23 - Updated the Python libraries for all TMDB API calls to improve compatibility and added [NFO creation for TV Shows](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Metadata-Tools#nfo-tv-show-creator) and artwork.  
 
 **March 29, 2025** - Version 1.0.22 fixed IMDB skip reporting and added additional diagnostic logging for troubleshooting. 
