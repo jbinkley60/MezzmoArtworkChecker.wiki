@@ -84,7 +84,7 @@ Copy these files over to your TV Show folder in Mezzmo and remove the series nam
 airwolf-series.xml needs to be renamed to series.xml after moving the file   <br>
 airwolf-poster.jpg needs to be renamed to poster.jpg after moving the file   <br>
 airwolf-folder.jpg needs to be renamed to folder.jpg after moving the file   <br>
-airwolf-fanart.jpg needs to be renamed to tanart.jpg after moving the file   <br>
+airwolf-fanart.jpg needs to be renamed to fanart.jpg after moving the file   <br>
 
 <br>
 
