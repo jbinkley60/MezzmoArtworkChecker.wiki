@@ -1,4 +1,4 @@
-Updated May 20, 2026
+Updated August 18, 2026
 
 **This page will be updated regularly.  Check back often for the latest information.**
 
@@ -78,6 +78,13 @@ The extras file contains metadata which currently isn't supported by the NFO pro
 <br> Here is what the NFO folder will look like after creating the files.
 
 <img width="927" height="480" alt="nfo_tv5" src="https://github.com/user-attachments/assets/0080087d-4616-4f28-9b50-dfb1f03ab2f0" />
+
+Copy these files over to your TV Show folder in Mezzmo and remove the series name from the file name: <br>
+
+airwolf-series.xml needs to be renamed to series.xml after moving the file   <br>
+airwolf-poster.jpg needs to be renamed to poster.jpg after moving the file   <br>
+airwolf-folder.jpg needs to be renamed to folder.jpg after moving the file   <br>
+airwolf-fanart.jpg needs to be renamed to tanart.jpg after moving the file   <br>
 
 <br>
 
