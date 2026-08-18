@@ -60,6 +60,7 @@ With the TVDB version 3 API shutting down at the end of July 2026, Mezzmo users 
 - Added option for minimal series.xml file creation (just TMDB series name) which is all that is needed for the Mezzmo NFO / Direct Mezzmo update episode tools.
 - Added option for actor artwork fetching with episode NFO file generation.  This aligns it with the episode direct Mezzmo update method.  Both options will fetch the same actor artwork.
 - Added detection for duplicate TMDB metadata items within the same episode which could cause data not to be inserted into the Mezzmo database and metadata processing to end prior to finishing all episodes. 
+- Detection and skipping of Mezzmo library episodes not found on TMDB
 
 
 
