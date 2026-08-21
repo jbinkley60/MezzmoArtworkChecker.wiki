@@ -1,4 +1,4 @@
-Last updated October 30, 2024
+Last updated August 21, 2026
 
 The Mezzmo Artwork Checker is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.
 
@@ -23,15 +23,20 @@ The Mezzmo Artwork checker has a small set of commands to operate the tool, down
 | bad (name)            | Processes bad image folder.  If followed by the image file name will mark an actor as having a bad  |
 |                       | and image checking on TMDB and IMDB will be skipped for this actor.                                 |
 |                       | Example:   mezzmo_actor.py bad john-doe   (File extension is optional)                              |
+| meta                  | Set of [metadata tools](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Metadata-Tools) for creating NFO files, series.xml files and directly updating metadata on your Mezzmo server|
 
 
 <br>
 
 **Example uses**: 
 
-mezzmo_actor.py   <br>
-mezzmo_actor.py images 100 <br>
-mezzmo_actor.py csv <br>
+mezzmo_actor.exe   <br>
+mezzmo_actor.exe images 100 <br>
+mezzmo_actor.exe csv <br>
+
+or <br>
+
+mezzmo_actor.exe meta
 
 <br>
     
