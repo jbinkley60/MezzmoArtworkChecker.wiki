@@ -1,22 +1,42 @@
-Updated August 18, 2026
+Updated August 21, 2026
 
 **This page will be updated regularly.  Check back often for the latest information.**
 
 ### NFO Creator
 
-Beginning with version 1.0.17 of the Mezzmo Artwork Checker additional tools to create NFO files for importing into Mezzmo, scraping files to create NFO files and eventually supporting direct reading and writing of movie metadata to Mezzmo was added.  
+Beginning with version 1.0.17 of the Mezzmo Artwork Checker additional tools to create NFO files for importing into Mezzmo, scraping files to create NFO files and eventually supporting direct reading and writing of movie metadata to Mezzmo is planned for version 1.0.25.   
 
-The first feature, manual creation of NFO files will be delivered with version 1.0.17.  It will be command line invoked with either:
+The command line to access the NFO, series.xml and episode tools is:
 
-**mezzmo_actor.py nfo**  <br>
-**mezzmo_actor.exe nfo** 
+**mezzmo_actor.py meta**  <br>
+**mezzmo_actor.exe meta** 
 
 <br>
 
+This will bring you to a menu where you can select various metadata actions:
+
+|     Option    |                            Description                               |
+|---------------|----------------------------------------------------------------------|
+| 1             | Creation of Movie NFO files                                          |
+| 2             | Creation of series.xml file                                          |
+| 3             | Creation of TV Show episode NFO files by series, season or episode **New**  |
+| 4             | Fetch TMDB metadata and directly write to Mezzmo database **Future** |
+| 5             | Fetch TMDB TV Show episode data and directly write to Mezzmo database **New**  |
+
+                                  
+
+<img width="980" height="480" alt="meta1" src="https://github.com/user-attachments/assets/a05812cf-b75e-4a8e-a9ed-3a9a68b0eb19" />
+
+<br>
+<br>
+
+Selecting option 1 will bring you to the ability to search on the movie you for which you want to create an NFO file. 
+
 This will provide a prompt to enter the movie name (and optional release year) for which you you wish to gather NFO metadata.
 
-![nfo1](https://github.com/jbinkley60/MezzmoArtworkChecker/assets/63779136/08833262-a960-4436-93de-1e861383bda7)
+<img width="950" height="480" alt="nfo1" src="https://github.com/user-attachments/assets/f6f29adc-4002-4d74-aea3-37b7e738923e" />
 
+<br>
 <br>
 
 The NFO utility will then query TMDB for movies which match your criteria and provide you a list of which movie you would like to select.
@@ -24,6 +44,7 @@ The NFO utility will then query TMDB for movies which match your criteria and pr
 ![nfo2](https://github.com/jbinkley60/MezzmoArtworkChecker/assets/63779136/5fa010e9-278e-4d45-bd79-f1e7c9ccea18)
 
 <br>
+
 
 Once you select a movie you will be prompted to enter a custom NFO file name.  You want the NFO file name to match the name of your video file so Mezzmo can match the two and import the metadata.  In this case I used a special naming convention for the Fast and Furious movie set.  In most cases you will just hit enter and leave this blank and the NFO file name will match the movie title.  
 
@@ -119,9 +140,57 @@ Mezzmo currently cannot import all NFO metadata due to a lack of standards for s
 
 When you are done you can leave the NFO and image files in the folder or copy them out elsewhere for safe keeping.  Mezzmo will not need them again unless you decide to do maintenance with an override or clear your Mezzmo database.  I typically do neither and move the NFO and image files.
 
+<br>
+
+### TV Show Episode NFO and Mezzmo Direct Updates
+
+Version 1.0.24 of the Mezzmo Artwork Checker delivered new features to support creating NFO files for an entire TV Show series, a season or a specific episode (**Menu Option 3**) or directly updating your Mezzmo server database directly (**Menu Option 5**).  These features were developed in response to TVDB shutting down their v3 API which Mezzmo uses internally, thus breaking the internal metadata scraper.  This external scraping meadata from TMDB and directly inserting into Mezzmo is the closest functionality to the internal Mezzmo scraper and the only external tool which can write directly to the Mezzmo server database.
+
+The menu options for either creating episode NFO files or direct updating are the same up until the final creation / update steps. In this example I chose option 5 and entered the word **"Outer"** .  The Mezzmo Artwork Checker searched Mezzmo's database and found 2 TV Show series with the word in the series name.
+
+
+<img width="984" height="480" alt="meta2" src="https://github.com/user-attachments/assets/e143d09d-a7e1-4ebd-91c5-7bfbfade20bf" />
 
 <br>
 <br>
 
+I selected Option 1 and them got prompted for the Season and Episode.  Entering 0 or hitting enter on the season will select the entire series.  In this  case I entered season 4 and chose to do the entire season and 10 episodes were found.  **Important Note:  Episodes must first be discovered by Mezzmo before NFO files or direct Mezzmo updates can occur.** The information in the Mezzmo server is needed for either function.  If you forget to discover the episodes just go back, rediscover them and then restart the process.  
 
+<img width="990" height="480" alt="meta3" src="https://github.com/user-attachments/assets/b5051c89-0831-4d10-8d88-3b9d7fb5e855" />
 
+<br>
+<br>
+
+Once you select the Mezzmo TV Show series the Mezzmo Artwork Checker will query TMDB to find the same series.  Note that your existing TV Show Series name from TVDB may not exactly match TMDB.  If so, you may not find the proper series on TMDB.  If this happens update the series names for the episodes on your Mezzmo server and restart the process.  In v1.0.25 you will be given the option the search for the series you want at TMDB and then update Mezzmo to avoid the renaming step.
+
+<img width="991" height="480" alt="meta4" src="https://github.com/user-attachments/assets/36593187-cee7-4414-a9e2-84d80e361a20" />
+
+<br>
+<br>
+
+At this point the Mezzmo Artwork Checker will either begin creating your episode NFO files or will prompt you to ensure you have stopped the Mezzmo server and GUI process and ask if you want to do a Mezzmo database file backup before performing the direct updates.  Note that the database backup can take some time depending upon whether you are running the Mezzmo Artwork Checker on your Mezzmo server or on a connected workstation and depending upon the size of your database file.  In this example I am performing direct updates to the Mezzmo server.
+
+<img width="981" height="480" alt="meta5" src="https://github.com/user-attachments/assets/7095b119-bf92-477f-8441-64da1291a26f" />
+
+<br>
+<br>
+
+Once either process completes a prompt will occur asking to fetch actor artwork.  This functionality is nto as full featured as using teh Mezzmo Artwork Checker natively with the "images" command.  Instead it is based upon leveraging the Mezzmo userposter folder.  It will look in the Mezzmo server and local userposter folders.  If it doesn't find the actor image it will fetch a new one.  You can review the downloaded images in the local userposter folder and then move them to your Mezzmo server userposter file when you are satisfied. 
+
+<img width="985" height="480" alt="meta6" src="https://github.com/user-attachments/assets/2635dd11-f92e-46e6-b754-8e6cb4476937" />
+
+<br>
+<br>
+
+If you chose Option 3 to create episode NFO files they will be placed in the local NFO folder.  You can the move them to your Mezzmo server folder where your media files are located.
+
+<img width="979" height="480" alt="meta7" src="https://github.com/user-attachments/assets/2fa07778-678c-47b8-9916-f2ee9a886abf" />
+
+<br>
+<br>
+
+<img width="989" height="480" alt="meta9" src="https://github.com/user-attachments/assets/751a19ed-a597-4d4e-9573-419620673fd0" />
+
+<br>
+<br>
+<br>
