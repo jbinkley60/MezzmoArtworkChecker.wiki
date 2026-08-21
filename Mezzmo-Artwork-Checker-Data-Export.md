@@ -85,5 +85,4 @@ Here are the fields in the four CSV files: <br>
 <br>
 <br>
 
-<img width="545" height="974" alt="young_sheldon1" src="https://github.com/user-attachments/assets/28c9aa59-f161-4a05-b64b-6759d082ab6d" />
 
