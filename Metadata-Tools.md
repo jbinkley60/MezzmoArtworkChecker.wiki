@@ -20,7 +20,7 @@ This will bring you to a menu where you can select various metadata actions:
 | 1             | Creation of Movie NFO files                                          |
 | 2             | Creation of series.xml file                                          |
 | 3             | Creation of TV Show episode NFO files by series, season or episode **New**  |
-| 4             | Fetch TMDB metadata and directly write to Mezzmo database **Future** |
+| 4             | Fetch TMDB movie metadata and directly write to Mezzmo database **Future** |
 | 5             | Fetch TMDB TV Show episode data and directly write to Mezzmo database **New**  |
 
                                   
