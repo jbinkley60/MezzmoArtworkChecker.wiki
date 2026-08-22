@@ -45,7 +45,7 @@ See the new [Proposed Features](https://github.com/jbinkley60/MezzmoArtworkCheck
 * Additional Bad Images folder where bad images can be moved and will be marked as bad. 
 * Create NFO, artwork and extras information files [for movies](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Metadata-Tools#nfo-creator) to import into Mezzmo.  
 * Create NFO, series.xml, extras information and artwork [for TV Shows](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Metadata-Tools#nfo-tv-show-creator)  
-* Create [TV Show Episode NFO files or directly update Mezzmo database ](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Metadata-Tools#tv-show-episode-nfo-and-mezzmo-direct-updates) for an entire series, season or individual episode **(New)**
+* Create [TV Show Episode NFO files or directly update Mezzmo database ](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Metadata-Tools#tv-show-episode-nfo-and-mezzmo-direct-updates) for a series, season or specific episode **(New)**
 
 <br>
 <br>
