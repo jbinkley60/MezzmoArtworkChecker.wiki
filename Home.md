@@ -15,6 +15,8 @@ The Mezzmo Artwork Checker is a tool designed to help you manage the capabilitie
 
 See the new [Proposed Features](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Proposed-New-Features) page to see features currently under development, being considered and proposed requests.
 
+**August 23, 2026** - version 1.0.24 - Added major new features via the "meta" command to support creation of NFO files for TV Show episodes and directly updating the Mezzmo server database.  These new NFo and direct update features were in response to the internal Mezzmo parser for TV Shows no longer working due to the TVDb v3 API shutdown at the end of July 2026.  The Mezzmo Artwork Checker leverages TMDB for actor information. 
+
 **May 20, 2026** - version 1.0.23 - Updated the Python libraries for all TMDB API calls to improve compatibility and added [NFO creation for TV Shows](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Metadata-Tools#nfo-tv-show-creator) and artwork.  
 
 **March 29, 2025** - Version 1.0.22 fixed IMDB skip reporting and added additional diagnostic logging for troubleshooting. 
