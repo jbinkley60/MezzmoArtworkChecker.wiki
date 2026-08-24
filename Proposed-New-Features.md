@@ -1,4 +1,4 @@
-Last updated August 18, 2026
+Last updated August 23, 2026
 
 ### Mezzmo Artwork Checker proposed new features
 
@@ -38,7 +38,7 @@ With the TVDB version 3 API shutting down at the end of July 2026, Mezzmo users 
     
 **v1.0.25 - Being planned - target release date mid-September 2026**
 - Add option to allow writing actor image files directly to Mezzmo server userposter folder vs. local userposter
-- Additional language support for TV Show episode and serial.xml creation (es, fr and de initially)
+- Additional language support for TV Show episode and series.xml creation (es, fr and de initially)
 - Search TMDB for matching series information when episode search from existing Mezzmo database does not match (i.e. TVDB and TMDB series names do not match)
 - Option to support overwriting existing Mezzmo episode series names with new TMDB series names when they do not match
 - Display country of origin and/or language for movies and TV Shows when searching TMDB and providing a user selection list in Mezzmo Artwork Checker
