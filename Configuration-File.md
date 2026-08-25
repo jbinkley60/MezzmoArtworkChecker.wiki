@@ -20,7 +20,7 @@ The Mezzmo Artwork Checker comes with a [sample configuration file](https://gith
 | 1                     | Mezzmo DB Connection Mode 1 = Normal journal mode 2 = WAL mode 1 is default                         |
 | Yes                   | Full filtered query when searching for TV show episodes. No is faster but may include albums and moviesets, in addition to TV shows.  Yes is default and slower but will only include TV Shows in the search results. |
 | en                    | Language for TV Show, Episode and Movie searches on TMDB.  Options are: en, es, de, and fr          |
-| Local                 | Userposter artwork output location.  Options are Local or Server.  Local is the default             |
+| Local                 | Userposter artwork output folder location.  Options are Local or Server.  Local is the default      |
 
 
 
