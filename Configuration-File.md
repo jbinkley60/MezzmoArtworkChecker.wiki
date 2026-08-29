@@ -1,4 +1,4 @@
-Last updated August 25, 2026
+Last updated August 29, 2026
 
 <br>
 
@@ -21,6 +21,7 @@ The Mezzmo Artwork Checker comes with a [sample configuration file](https://gith
 | Yes                   | Full filtered query when searching for TV show episodes. No is faster but may include albums and moviesets, in addition to TV shows.  Yes is default and slower but will only include TV Shows in the search results. |
 | en                    | Language for TV Show, Episode and Movie searches on TMDB.  Options are: en, es, de, and fr          |
 | Local                 | Userposter artwork output folder location.  Options are Local or Server.  Local is the default      |
+| Local                 | NFO / Series.xml output folder.  Local or specific folder location (i.e. v:\mezzmo\folder\ )        |
 
 
 
