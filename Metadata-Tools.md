@@ -1,4 +1,4 @@
-Updated August 21, 2026
+Updated August 29, 2026
 
 **This page will be updated regularly.  Check back often for the latest information.**
 
@@ -175,7 +175,7 @@ At this point the Mezzmo Artwork Checker will either begin creating your episode
 <br>
 <br>
 
-Once either process completes a prompt will occur asking to fetch actor artwork.  This functionality is nto as full featured as using teh Mezzmo Artwork Checker natively with the "images" command.  Instead it is based upon leveraging the Mezzmo userposter folder.  It will look in the Mezzmo server and local userposter folders.  If it doesn't find the actor image it will fetch a new one.  You can review the downloaded images in the local userposter folder and then move them to your Mezzmo server userposter file when you are satisfied. 
+Once either process completes a prompt will occur asking to fetch actor artwork.  This functionality is not as full featured as using the Mezzmo Artwork Checker natively with the "images" command.  Instead it is based upon leveraging the Mezzmo userposter folder.  It will look in the Mezzmo server and local userposter folders.  If it doesn't find the actor image it will fetch a new one.  You can review the downloaded images in the local userposter folder and then move them to your Mezzmo server userposter file when you are satisfied. 
 
 <img width="985" height="480" alt="meta6" src="https://github.com/user-attachments/assets/2635dd11-f92e-46e6-b754-8e6cb4476937" />
 
