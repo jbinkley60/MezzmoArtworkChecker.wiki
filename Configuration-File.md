@@ -1,4 +1,4 @@
-Last updated August 29, 2026
+Last updated September 5, 2026
 
 <br>
 
@@ -22,6 +22,8 @@ The Mezzmo Artwork Checker comes with a [sample configuration file](https://gith
 | en                    | Language for TV Show, Episode and Movie searches on TMDB.  Options are: en, es, de, and fr          |
 | Local                 | Userposter artwork output folder location.  Options are Local or Server.  Local is the default      |
 | Local                 | NFO / Series.xml output folder.  Local or specific folder location (i.e. v:\mezzmo\folder\ )        |
+| 10                    | Number of Mezzmo database backups to retain.  0 is unlimited.  10 is default                        |
+| 50                    | Minimum disk space (GB) to perform Mezzmo database backups.  50GB is default                        |
 
 
 
@@ -30,7 +32,7 @@ The Mezzmo Artwork Checker comes with a [sample configuration file](https://gith
 * Please backup your Mezzmo database before using the Mezzmo Artwork Checker.  The meta option will prompt you when using the Mezzmo direct database updates.
 * It is also highly suggested to run this tool with the Mezzmo server service stopped and the Mezzmo GUI shutdown to avoid any potential database contention.  When using the meta option you will be asked prior to direct Mezzmo database updates
 * The actor image sizes correspond to: w300 = 300x450, w500 = 500x750 or w780 = 780x1170
-* WAL mode isn't recommended unless you are running the Mezzmo Artwork Checker directly on your Mezzmo server machine and even then use with caution.
+
 
 <br>
 
