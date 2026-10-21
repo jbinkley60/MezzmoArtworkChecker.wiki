@@ -15,7 +15,7 @@ The Mezzmo Artwork Checker is a tool designed to help you manage the capabilitie
 
 See the new [Proposed Features](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Proposed-New-Features) page to see features currently under development, being considered and proposed requests.
 
-**October 20, 2026** - version 1.0.25 - A significant number of improvements for the recent direct updating of Mezzmo for TV Shows, introduced in v1.0.24.  Added a Mezzmo maintenance feature menu to allow better control and support of your Mezzmo database.  
+**October 20, 2026** - version 1.0.25 - A significant number of improvements for the recent direct updating of Mezzmo for TV Shows, introduced in v1.0.24.  Added a [Maintenance Menu](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Metadata-Tools/_edit#mezzmo-database-maintenance-utilities) feature menu to allow better control and support of your Mezzmo database. This includes reindexing, backups, table exports and more. 
 
 **August 23, 2026** - version 1.0.24 - Added major new features via the [**"meta" command**](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Metadata-Tools#tv-show-episode-nfo-and-mezzmo-direct-updatesl) to support creation of NFO files for TV Show episodes and directly updating the Mezzmo server database.  These new NFO and direct update features were in response to the internal Mezzmo parser for TV Shows no longer working due to the TVDB v3 API shutdown at the end of July 2026.  The Mezzmo Artwork Checker leverages TMDB for TV Show metadata and actor information. 
 
