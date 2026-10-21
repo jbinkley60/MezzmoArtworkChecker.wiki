@@ -1,4 +1,4 @@
-Updated August 29, 2026
+Updated October 21, 2026
 
 **This page will be updated regularly.  Check back often for the latest information.**
 
@@ -22,10 +22,12 @@ This will bring you to a menu where you can select various metadata actions:
 | 3             | Creation of TV Show episode NFO files by series, season or episode **New**  |
 | 4             | Fetch TMDB movie data and directly write to Mezzmo database **Future** |
 | 5             | Fetch TMDB TV Show episode data and directly write to Mezzmo database **New**  |
+| 10            | Mezzmo Database Maintenance Utilities **New**                        |
 
                                   
+<img width="950" height="480" alt="meta11" src="https://github.com/user-attachments/assets/1722533d-fd2c-4dae-a203-97c84aead354" />
 
-<img width="980" height="480" alt="meta1" src="https://github.com/user-attachments/assets/a05812cf-b75e-4a8e-a9ed-3a9a68b0eb19" />
+
 
 <br>
 <br>
@@ -194,3 +196,18 @@ If you chose Option 3 to create episode NFO files they will be placed in the loc
 <br>
 <br>
 <br>
+
+### Mezzmo Database Maintenance Utilities
+
+Introduced in version 1.0.25 these set of tools allow you more control and better administration of your Mezzzmo database.  When you select Mezzmo Database Maintenance Utilities a check will be performed to ensure your Mezzmo server and GUI are not running since some of these functions require sole access to the database to avoid corruption.
+
+If your Mezzmo server or GUI are running a message will appear asking you to shut them down.  You cannot proceed until they are no longer running.
+
+<img width="953" height="480" alt="maint1" src="https://github.com/user-attachments/assets/e68e4e46-ae7a-4c80-ae3f-7fac87f66182" />
+
+Once you answer Y the maintenance menu will appear.  The menu options are self-explanatory and provide a set of tools which can be very beneficial.  Note that database backups and reindexing can take a few minutes to complete.  They will run faster if your Mezzmo database is on an SSD on the Mezzmo server and this tool is run from the server itself vs. across your network.  Running remotely across a network is supported but will be slower.  Exporting of some tables in the Mezzmo database are provided to help offer additional insight into the database contents.  As well duplicate media reports are provided for movies and TV Episodes.
+
+
+<img width="950" height="480" alt="maint2" src="https://github.com/user-attachments/assets/09f7dfa1-3f28-4f4d-91b7-8f332c51bc6c" />
+
+
