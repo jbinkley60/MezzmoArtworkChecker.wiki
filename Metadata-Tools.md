@@ -4,7 +4,7 @@ Updated August 29, 2026
 
 ### NFO Creator
 
-Beginning with version 1.0.17 of the Mezzmo Artwork Checker additional tools to create NFO files for importing into Mezzmo, scraping files to create NFO files and eventually supporting direct reading and writing of movie metadata to Mezzmo is planned for version 1.0.25.   
+Beginning with version 1.0.17 of the Mezzmo Artwork Checker additional tools to create NFO files for importing into Mezzmo, scraping files to create NFO files and eventually supporting direct reading and writing of movie metadata to Mezzmo is planned for version 1.0.26.   
 
 The command line to access the NFO, series.xml and episode tools is:
 
