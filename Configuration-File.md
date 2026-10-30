@@ -1,4 +1,4 @@
-Last updated September 5, 2026
+Last updated October 29, 2026
 
 <br>
 
@@ -24,6 +24,8 @@ The Mezzmo Artwork Checker comes with a [sample configuration file](https://gith
 | Local                 | NFO / Series.xml output folder.  Local or specific folder location (i.e. v:\mezzmo\folder\ )        |
 | 10                    | Number of Mezzmo database backups to retain.  0 is unlimited.  10 is default                        |
 | 50                    | Minimum disk space (GB) to perform Mezzmo database backups.  50GB is default                        |
+| Yes                   | Get Guest stars when creating TV show NFO files and updating Mezzmo database.  Yes is default       |
+| No                    | Create TV show NFO / artwork subfolders vs. default NFO single folder.  No is default               |
 
 
 
