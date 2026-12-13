@@ -1,4 +1,4 @@
-Last updated October 29, 2026
+Last updated December 13, 2026
 
 <br>
 
@@ -26,6 +26,7 @@ The Mezzmo Artwork Checker comes with a [sample configuration file](https://gith
 | 50                    | Minimum disk space (GB) to perform Mezzmo database backups.  50GB is default                        |
 | Yes                   | Get Guest stars when creating TV show NFO files and updating Mezzmo database.  Yes is default       |
 | No                    | Create TV show NFO / artwork subfolders vs. default NFO single folder.  No is default               |
+| 20                    | # Number of TMDB TV Show and Movie search results to display (10-50).  20 is default.               |
 
 
 
